@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "buttons": [
+    {
+      "id": "discord",
+      "label": "Discord",
+      "url": "https://discord.gg/GzGC8Y46yV",
+      "enabled": true,
+      "openIn": "new_tab"
+    },
+    {
+      "id": "knightflix",
+      "label": "Knightflix",
+      "url": "https://knightflix.in/",
+      "enabled": true,
+      "openIn": "new_tab"
+    }
+  ]
+}
