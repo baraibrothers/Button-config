@@ -23,5 +23,12 @@
       "openIn": "new_tab",
       "icon": "gamexvault"
     }
-  ]
+  ],
+  "chiaki": 
+  {
+  "enabled": true,
+  "sessionServerUrl": "https://cloudps5.knightflix.in",
+  "downloadUrl": "https://cloudps5.knightflix.in/download/",
+  "captureUrl": "https://cloudps5.knightflix.in/capture/"
+  }
 }
