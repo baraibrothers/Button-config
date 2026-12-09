@@ -8,14 +8,14 @@
                 },
     "update":  {
                    "enabled":  true,
-                   "version":  "1.10.2",
+                   "version":  "1.10.3",
                    "channel":  "stable",
-                   "mandatory":  true,
+                   "mandatory":  false,
                    "packageUrl":  "https://cloudps5.knightflix.in/download/cloudps-share.zip",
-                   "packageSha256":  "3db78f52da00a768bc6484d4c7b1516f5ba7a0826477fec43502a68e722b27b1",
-                   "packageSizeBytes":  200801113,
+                   "packageSha256":  "8e97af3e30b84818b6b757bd94b635f1069476002507df14c6fb3eaf93c3cdb7",
+                   "packageSizeBytes":  200817714,
                    "minLauncherVersion":  "1.0.0",
-                   "releaseNotes":  "CloudPS 1.10.2",
+                   "releaseNotes":  "CloudPS 1.10.3",
                    "checkUrl":  "https://raw.githubusercontent.com/baraibrothers/Button-config/main/ps5cloud.json"
                }
 }
