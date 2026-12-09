@@ -11,7 +11,7 @@
                    "version":  "1.10.4",
                    "channel":  "stable",
                    "mandatory":  true,
-                   "packageUrl":  "https://cloudps5.knightflix.in/download/cloudps-share.zip",
+                   "packageUrl":  "https://cloudps5.knightflix.in/download/cloudps-share-1.10.4.zip",
                    "packageSha256":  "42e8c17ad03cd9f8714eb1e4e1726a3cbe1ec1198601c29234c5eb5efd7e3b06",
                    "packageSizeBytes":  224317226,
                    "minLauncherVersion":  "1.0.0",
