@@ -1,1 +1,45 @@
-
+{
+  "version": 1,
+  "defaultBaseUrl": "https://gotify.knightflix.in",
+  "cacheTtlSeconds": 300,
+  "projects": {
+    "nkg24news": {
+      "enabled": true,
+      "baseUrl": "https://gotify.knightflix.in",
+      "appName": "NKG24News",
+      "events": {
+        "views": {
+          "enabled": true,
+          "priority": 3,
+          "cooldownSeconds": 60,
+          "titlePrefix": "NKG24News व्यू"
+        },
+        "comment": {
+          "enabled": true,
+          "priority": 7,
+          "cooldownSeconds": 0,
+          "titlePrefix": "NKG24News नई टिप्पणी"
+        },
+        "readnewspaper": {
+          "enabled": true,
+          "priority": 4,
+          "cooldownSeconds": 60,
+          "titlePrefix": "NKG24News ई-पेपर"
+        }
+      }
+    },
+    "example-other-app": {
+      "enabled": false,
+      "baseUrl": "https://gotify.knightflix.in",
+      "appName": "OtherApp",
+      "events": {
+        "alert": {
+          "enabled": true,
+          "priority": 8,
+          "cooldownSeconds": 0,
+          "titlePrefix": "OtherApp Alert"
+        }
+      }
+    }
+  }
+}
